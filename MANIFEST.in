@@ -1,2 +1,5 @@
 include README.md
 include requirements.txt
+recursive-include octoprint_M300Player/templates *
+recursive-include octoprint_M300Player/translations *
+recursive-include octoprint_M300Player/static *
